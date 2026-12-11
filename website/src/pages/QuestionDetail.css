@@ -16,10 +16,6 @@
 	transition: color 0.2s;
 }
 
-.breadcrumb a:hover {
-	color: var(--primary-color);
-}
-
 .breadcrumb .separator {
 	color: var(--text-muted);
 }
@@ -135,11 +131,6 @@
 	transition: all 0.2s;
 }
 
-.description a:hover {
-	color: var(--primary-dark);
-	border-bottom-color: var(--primary-dark);
-}
-
 .description code {
 	background-color: var(--background);
 	padding: 0.2rem 0.4rem;
@@ -165,6 +156,16 @@
 	border: none;
 	color: inherit;
 	font-size: 0.9rem;
+}
+
+/* Link hover states */
+.breadcrumb a:hover {
+	color: var(--primary-color);
+}
+
+.description a:hover {
+	color: var(--primary-dark);
+	border-bottom-color: var(--primary-dark);
 }
 
 .code-container {
