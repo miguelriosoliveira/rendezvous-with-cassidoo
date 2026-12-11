@@ -67,7 +67,7 @@ importers:
         specifier: github:miguelriosoliveira/shared-configs
         version: https://codeload.github.com/miguelriosoliveira/shared-configs/tar.gz/f705a503bf5d5b909208ccc06e6d7f84fbe2ac7c
       '@types/node':
-        specifier: ^26.6.11
+        specifier: ^26.6.12
         version: 26.6.12
       '@types/react':
         specifier: ^19.3.3
