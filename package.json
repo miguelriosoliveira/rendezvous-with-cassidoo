@@ -3,7 +3,7 @@
 	"version": "1.0.0",
 	"license": "MIT",
 	"engines": {
-		"node": ">=26.13.1"
+		"node": ">=26.15.0"
 	},
 	"scripts": {
 		"prepare": "husky",
@@ -16,7 +16,7 @@
 		"website": "cd website && pnpm generate-data && pnpm dev"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.10",
+		"@biomejs/biome": "2.6.11",
 		"@miguelriosoliveira/shared-configs": "github:miguelriosoliveira/shared-configs",
 		"@stryker-mutator/core": "^10.1.1",
 		"@stryker-mutator/vitest-runner": "^10.1.1",
