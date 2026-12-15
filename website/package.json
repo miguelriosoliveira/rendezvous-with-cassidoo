@@ -4,7 +4,7 @@
 	"version": "0.0.0",
 	"type": "module",
 	"engines": {
-		"node": ">=26.13.1"
+		"node": ">=26.15.0"
 	},
 	"scripts": {
 		"generate-data": "tsx scripts/generate-data.ts",
@@ -30,8 +30,8 @@
 		"@types/react-dom": "^19.3.0",
 		"@types/react-syntax-highlighter": "^15.5.13",
 		"@vitejs/plugin-react": "^6.3.1",
-		"tsx": "^4.23.15",
+		"tsx": "^4.23.16",
 		"typescript": "~7.0.2",
-		"vite": "^8.4.2"
+		"vite": "^8.4.3"
 	}
 }
